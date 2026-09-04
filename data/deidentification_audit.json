@@ -1,0 +1,17 @@
+{
+  "columns": [
+    "teacher_id",
+    "student_id",
+    "item_id",
+    "pre",
+    "post"
+  ],
+  "n_teachers": 20,
+  "n_students": 1304,
+  "n_rows": 10432,
+  "direct_identifier_fields_removed": true,
+  "teacher_and_student_codes_randomly_replaced": true,
+  "linkage_key_exported": false,
+  "item_and_response_values_unchanged": true,
+  "csv_sha256": "834c733f9b3aec3b8d3c2a3f97218c07a81e836968ba41f92fbd19391e800bc7"
+}

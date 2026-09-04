@@ -1,0 +1,2 @@
+# Preserve released bytes, including CSV line endings, for SHA-256 verification.
+* -text

@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "primary_comparison_before_and_after_recoding": {
+    "overall_results.csv": {
+      "estimate": 7.976828086952992e-10,
+      "se": 1.0666853296481538e-08,
+      "ci_low": 1.8493507447647772e-08,
+      "ci_high": 2.0088873176060673e-08,
+      "df": 5.745983161276058e-06,
+      "p_value": 1.1711052509502277e-13,
+      "n_students": 0.0,
+      "n_teachers": 0.0,
+      "n_changes": 0.0
+    },
+    "question_results.csv": {
+      "estimate": 7.976831417622066e-10,
+      "se": 9.425632399584494e-09,
+      "ci_low": 1.7689628498129828e-08,
+      "ci_high": 1.928499421266494e-08,
+      "df": 4.318903233269111e-06,
+      "p_value": 7.420680400022084e-09,
+      "p_holm": 7.420680400022084e-09,
+      "pre_mean": 0.0,
+      "post_mean": 0.0,
+      "pre_sd": 4.440892098500626e-16,
+      "post_sd": 2.220446049250313e-16,
+      "n": 0.0
+    }
+  },
+  "all_holm_decisions_unchanged": true,
+  "all_sensitivity_comparisons_passed": true,
+  "all_20_omission_refits_match_after_reordering": true,
+  "cleaned_data_sha256": "834c733f9b3aec3b8d3c2a3f97218c07a81e836968ba41f92fbd19391e800bc7"
+}

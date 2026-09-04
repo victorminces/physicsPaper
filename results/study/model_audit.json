@@ -1,0 +1,210 @@
+{
+  "analysis_version": "1.0.0",
+  "synthetic_data": false,
+  "input_sha256": "834c733f9b3aec3b8d3c2a3f97218c07a81e836968ba41f92fbd19391e800bc7",
+  "input_scope": "Previously matched complete analytic responses; upstream matching not rerun.",
+  "model": "change = mu + alpha_q + teacher_intercept + nested_student_intercept + residual",
+  "constraint": "sum(alpha_q) = 0; beta_q = mu + alpha_q",
+  "item_order": [
+    "physics_enjoyment",
+    "science_career",
+    "physics_career",
+    "school_liking",
+    "science_enjoyment",
+    "learning",
+    "attention",
+    "excitement"
+  ],
+  "variance_order": [
+    "teacher",
+    "student_within_teacher",
+    "physics_enjoyment",
+    "science_career",
+    "physics_career",
+    "school_liking",
+    "science_enjoyment",
+    "learning",
+    "attention",
+    "excitement"
+  ],
+  "inference": "Observed REML Hessian Satterthwaite t; pointwise 95% CI",
+  "multiplicity": "Holm over eight two-sided item tests; overall test separate",
+  "numerical_settings": {
+    "lower_log_variance": -16.0,
+    "upper_log_variance": 7.0,
+    "boundary_margin": 2.0,
+    "hessian_step": 0.001,
+    "variance_gradient_step": 0.0002
+  },
+  "primary": {
+    "converged": true,
+    "message": "Optimization terminated successfully.",
+    "reml_negative_loglik": 17629.488814006374,
+    "variance_parameters": [
+      0.020026307243281992,
+      0.5655999400413251,
+      1.3892224382702718,
+      1.7619604835680232,
+      1.7591150699127935,
+      2.1625208590740086,
+      1.5147328494314498,
+      1.0980229169085214,
+      0.8817038210317198,
+      1.256678100130846
+    ],
+    "hessian_eigenvalues": [
+      2.6239714609130185,
+      349.6578593119629,
+      428.6511926999005,
+      505.04479808031596,
+      518.8307668638415,
+      538.4011896859237,
+      552.4143531113787,
+      570.2448369984221,
+      587.0914146514507,
+      587.9340425285069
+    ],
+    "at_boundary": false,
+    "optimizer_runs": [
+      {
+        "success": true,
+        "nll": 17629.488814010845,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "success": true,
+        "nll": 17629.48881400724,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "success": true,
+        "nll": 17629.488814006945,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "success": true,
+        "nll": 17629.488814006374,
+        "message": "Optimization terminated successfully."
+      }
+    ]
+  },
+  "homogeneous": {
+    "converged": true,
+    "message": "Optimization terminated successfully.",
+    "reml_negative_loglik": 17766.079327006304,
+    "variance_parameters": [
+      0.01990446896109898,
+      0.596193761419424,
+      1.466263957671401
+    ],
+    "hessian_eigenvalues": [
+      2.366421834493355,
+      373.1073194718774,
+      4599.2296777595475
+    ],
+    "at_boundary": false,
+    "optimizer_runs": [
+      {
+        "success": true,
+        "nll": 17766.07932701001,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      {
+        "success": true,
+        "nll": 17766.079327029267,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "success": true,
+        "nll": 17766.07932700887,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "success": true,
+        "nll": 17766.079327006304,
+        "message": "Optimization terminated successfully."
+      }
+    ]
+  },
+  "validation": {
+    "dense_primary_nll_error": 0.0,
+    "dense_homogeneous_nll_error": 0.0,
+    "independent_mixedlm": {
+      "overall_estimate": 0.3819737187557266,
+      "overall_se": 0.041673893808295275,
+      "warnings": [],
+      "scope": "Question means, common variances and overall SE; not heterogeneous Satterthwaite df."
+    },
+    "hessian_step_checks": [
+      {
+        "contrast": "overall",
+        "df": 13.636435245898305,
+        "df_double_step": 13.636424622318891,
+        "p_value_double_step": 3.3527497355056225e-07
+      },
+      {
+        "contrast": "item_1",
+        "df": 31.730996385708853,
+        "df_double_step": 31.73097173283792,
+        "p_value_double_step": 3.429400960143111e-10
+      },
+      {
+        "contrast": "item_2",
+        "df": 38.85583483828721,
+        "df_double_step": 38.85580468692886,
+        "p_value_double_step": 1.2766385810301233e-06
+      },
+      {
+        "contrast": "item_3",
+        "df": 38.81170090055661,
+        "df_double_step": 38.81167107755078,
+        "p_value_double_step": 5.602556363141193e-10
+      },
+      {
+        "contrast": "item_4",
+        "df": 47.49415954380049,
+        "df_double_step": 47.49412297898253,
+        "p_value_double_step": 2.9982460346861877e-15
+      },
+      {
+        "contrast": "item_5",
+        "df": 34.265260447747124,
+        "df_double_step": 34.265233853267034,
+        "p_value_double_step": 1.6262008475969865e-08
+      },
+      {
+        "contrast": "item_6",
+        "df": 26.770397430214366,
+        "df_double_step": 26.77037650173298,
+        "p_value_double_step": 8.37743500732671e-07
+      },
+      {
+        "contrast": "item_7",
+        "df": 23.290216273799974,
+        "df_double_step": 23.290198170131525,
+        "p_value_double_step": 0.005975288649493974
+      },
+      {
+        "contrast": "item_8",
+        "df": 29.54794154356655,
+        "df_double_step": 29.547918637548207,
+        "p_value_double_step": 1.691286418179432e-07
+      }
+    ]
+  },
+  "diagnostics": {
+    "conditional_residual_skewness": 0.1566615427642848,
+    "conditional_residual_excess_kurtosis": 1.6043332147093539,
+    "note": "Conditional residuals are correlated and shrunken; plots are descriptive."
+  },
+  "gee_warnings": [],
+  "software": {
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.1"
+  },
+  "python": "3.12.14",
+  "platform": "Windows"
+}

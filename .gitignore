@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.mplconfig/
+reproduced_study/
+demo_results/
+*_synthetic_input.csv
