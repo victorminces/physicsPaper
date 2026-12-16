@@ -1,0 +1,17 @@
+item_id,wave,relation_to_codebook,workbooks
+attention,post,exact,20
+attention,pre,exact,20
+excitement,post,exact,20
+excitement,pre,exact,20
+learning,post,exact,20
+learning,pre,exact,20
+physics_career,post,exact,20
+physics_career,pre,exact,20
+physics_enjoyment,post,exact,20
+physics_enjoyment,pre,exact,20
+school_liking,post,exact,20
+school_liking,pre,exact,20
+science_career,post,exact,20
+science_career,pre,exact,20
+science_enjoyment,post,exact,20
+science_enjoyment,pre,exact,20

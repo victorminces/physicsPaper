@@ -1,0 +1,4 @@
+item_id,teacher_sd,profile_low,profile_high,class_sd,residual_sd,teacher_boundary,class_boundary
+physics_enjoyment,0.019133046436736193,0.0,0.1865777026566026,0.0,1.407278023243293,False,True
+science_career,0.0,0.0,0.17877028447477203,0.0,1.505155324837173,True,True
+physics_career,0.039837266041117834,0.0,0.23845520469454168,0.21449604212136297,1.4888424446418482,False,False
